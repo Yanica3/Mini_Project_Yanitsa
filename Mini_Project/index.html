@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student GIS Control Panel</title>
+</head>
+<body>
+
+    <h1>Student GIS Control Panel</h1>
+ 
+    <input type="text" id="nameInput" placeholder="Въведи име">
+    <button onclick="Message()">Покажи съобщение</button>
+
+    <p id="message"></p>
+
+    <br>
+
+    
+    <button onclick="Panel()">Покажи панел</button>
+    <button onclick="hidePanel()">Скрий панел</button>
+
+    
+    <div id="panel" style="display: none;">
+        <p>Map will be displayed here</p>
+        <p id="layer">Layer: Cities</p>
+        <p>Scale: 1:50000</p>
+        <button onclick="changeLayer()">Смени слой</button>
+    </div>
+
+    <script src="pr.js"></script>
+
+</body>
+</html>
